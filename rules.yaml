@@ -445,3 +445,12 @@ config:
         - DOMAIN,bbs.mobileapi.hupu.com
         # ======= IT之家 ======= #
         - DOMAIN,cmt.ithome.com
+        # ======= TelemetryCleaner ======= #
+        # https://github.com/Eynnzerr/TelemetryCleaner
+        # - DOMAIN,dm.wo.com.cn,REJECT
+        # - DOMAIN-SUFFIX,fxltsbl.com,REJECT
+        # - DOMAIN,typdm.tydevice.com,REJECT
+        # - DOMAIN,zzhc.vnet.cn,REJECT
+        # - DOMAIN,vcodevisual.vivo.xyz,REJECT
+        # - DOMAIN,qcc.qualcomm.cn,REJECT
+        # - DOMAIN,qcc.qualcomm.com,REJECT
